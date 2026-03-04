@@ -1,0 +1,8 @@
+/* (paste your full App.css from previous message here) */
+/* Make sure these classes exist: */
+
+.bg-2hr { background: linear-gradient(to bottom, #f5e6d3, #f5f5f0); }
+.bg-4hr { background: linear-gradient(to bottom, #d9e6f2, #a8dadc); }
+.bg-6hr { background: linear-gradient(to bottom, #d4e4d4, #9d88f0); }
+
+/* ... rest of your styles ... */
